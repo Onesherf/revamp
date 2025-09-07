@@ -1,5 +1,5 @@
 # revamp
-<h1 align="center">Hi there 👋, I'm [Your Name]</h1>
+<h1 align="center">Hi there 👋, I'm Sherif Iddrisu</h1>
 <h3 align="center">🌍 Front-End Developer | Vision-Driven Technologist | Digital Systems Builder</h3>
 
 <p align="center">
